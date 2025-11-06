@@ -1,0 +1,20 @@
+*{
+    margin:10px;
+    padding:10px;
+}
+.booklist{
+
+    display: grid;
+   
+    gap:1rem;
+}
+@media screen and (min-width:778px) {
+    .booklist{
+        grid-template-columns: repeat(3,1fr);
+    }
+    
+}
+.book{
+    background-color: lightblue;
+    border-radius: 15px;
+}
